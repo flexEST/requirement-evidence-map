@@ -1,0 +1,9 @@
+{
+  "requirements": [
+    {"id":"CSV-EXPORT","revision":2,"checks":["header-stability","preserve-quoted-cells"]},
+    {"id":"AUDIT-REPORT","revision":1,"checks":["write-audit-totals"],"depends_on":["CSV-EXPORT"]},
+    {"id":"REPORT-DELIVERY","revision":1,"checks":["bundle-delivery"],"depends_on":["AUDIT-REPORT"]},
+    {"id":"DARK-MODE","revision":1,"checks":["contrast"],"required":false},
+    {"id":"CURRENCY-ROUNDING","revision":3,"checks":["round-cent"]}
+  ]
+}

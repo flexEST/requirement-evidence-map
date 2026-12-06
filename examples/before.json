@@ -1,0 +1,9 @@
+{
+  "results": [
+    {"check":"header-stability","revision":2,"outcome":"pass"},
+    {"check":"preserve-quoted-cells","revision":1,"outcome":"pass"},
+    {"check":"write-audit-totals","revision":1,"outcome":"pass"},
+    {"check":"bundle-delivery","revision":1,"outcome":"pass"},
+    {"check":"round-cent","revision":3,"outcome":"fail"}
+  ]
+}
